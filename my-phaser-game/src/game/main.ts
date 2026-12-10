@@ -2,6 +2,8 @@ import { MainGame } from "./scenes/main-game";
 import { GameOver } from "./scenes/gameover";
 import { AUTO, Game, Scale, Types } from "phaser";
 import { GameUi } from "./scenes/Game-UI";
+import { PreLoader} from "./scenes/preloader";
+import { Level02 } from "./scenes/Level-02";
 // Find out more information about the Game Config at:
 // https://docs.phaser.io/api-documentation/typedef/types-core#gameconfig
 const config: Types.Core.GameConfig = {
@@ -21,7 +23,7 @@ const config: Types.Core.GameConfig = {
       debug: true,
     },
   },
-  scene: [MainGame, GameUi, GameOver],
+  scene: [PreLoader, MainGame, Level02, GameUi, GameOver],
 };
 
 const StartGame = (parent: string) => {

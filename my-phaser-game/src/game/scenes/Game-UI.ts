@@ -1,10 +1,11 @@
 import { Scene } from "phaser";
+import { levels } from "../Utils/constants";
 
 export class GameUi extends Scene {
   scoreText: Phaser.GameObjects.Text;
 
   constructor() {
-    super("GameUi");
+    super(levels.gameui);
   }
 
   create() {
@@ -18,7 +19,7 @@ export class GameUi extends Scene {
   }
 
   updateScore(parent: any, value: number
-    
+
   ) {
     console.log("updateScore Executed", parent, value);
     this.scoreText.text = `Score: ${value}`;
