@@ -56,7 +56,7 @@ export class BaseLevel extends Scene {
     saw.setBounce(1);
   }
 
-  spawnSpike(): void {
+  spawnSpike(x: number, y: number): void {
     const saw = this.enemies.create(x, y, "blocks", "Spike");
     saw.setScale(0.25);
   }

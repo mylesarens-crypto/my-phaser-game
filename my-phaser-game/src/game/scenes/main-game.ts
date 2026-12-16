@@ -40,7 +40,6 @@ export class MainGame extends BaseLevel {
 
     this.enemies = this.physics.add.group();
     this.spawnSaw();
-    this.spawnSaw();
 
     this.player = new Player(this, 400, 400);
 

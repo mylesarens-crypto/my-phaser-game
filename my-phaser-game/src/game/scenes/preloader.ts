@@ -19,6 +19,44 @@ export class PreLoader extends Scene {
   }
 
   create() {
+    this.anims.create({
+      key: "left",
+      frames: this.anims.generateFrameNumbers("dude", {
+        start: 0,
+        end: 3,
+      }),
+      repeat: -1,
+      frameRate: 15,
+    });
+
+    this.anims.create({
+      key: "right",
+      frames: this.anims.generateFrameNumbers("dude", {
+        start: 5,
+        end: 8,
+      }),
+      repeat: -1,
+      frameRate: 15,
+    });
+    this.anims.create({
+      key: "up",
+      frames: this.anims.generateFrameNumbers("dude", {
+        start: 4,
+        end: 4,
+      }),
+      repeat: -1,
+      frameRate: 4,
+    });
+
+    this.anims.create({
+      key: "stop",
+      frames: this.anims.generateFrameNumbers("dude", {
+        start: 4,
+        end: 4,
+      }),
+      repeat: -1,
+      frameRate: 4,
+    });
     this.scene.start(levels.level01);
   }
 }
